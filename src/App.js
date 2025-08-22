@@ -10,7 +10,7 @@ import { ScheduleProvider } from './contexts/ScheduleContext';
 const App=()=>{
   
   return(
-    
+    <div className='App'>
       <ScheduleProvider>
        
           <Routes>
@@ -19,7 +19,7 @@ const App=()=>{
         </Routes>
      
       </ScheduleProvider>
-   
+   </div>
   );
 };
 
